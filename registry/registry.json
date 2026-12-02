@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "open-consip",
   "source_repo": "dataciviclab/open-consip",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-02",
   "gcs": {
     "clean": "year",
     "prefix": "open-consip/"
@@ -27,7 +27,7 @@
       "partitions": {
         "2024": 24960,
         "2025": 25338,
-        "2026": 25515
+        "2026": 25553
       },
       "columns": [
         {
@@ -100,7 +100,7 @@
         "consip_amministrazioni__mart_pa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-11-25T11:58:15.719728+00:00",
+        "at": "2026-12-02T00:55:31.791010+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -124,7 +124,7 @@
       "partitions": {
         "2024": 1823,
         "2025": 1938,
-        "2026": 1854
+        "2026": 1877
       },
       "columns": [
         {
@@ -284,7 +284,7 @@
         "consip_bandi_e_gare__mart_competizione_strumento"
       ],
       "last_run": {
-        "at": "2026-11-25T12:00:28.565306+00:00",
+        "at": "2026-12-02T00:55:47.563898+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -308,7 +308,7 @@
       "partitions": {
         "2024": 711073,
         "2025": 494745,
-        "2026": 279476
+        "2026": 296544
       },
       "columns": [
         {
@@ -382,7 +382,7 @@
         "consip_cataloghi__mart_cataloghi_per_categoria"
       ],
       "last_run": {
-        "at": "2026-11-25T12:09:49.006535+00:00",
+        "at": "2026-12-02T00:56:33.212781+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -550,7 +550,7 @@
       "partitions": {
         "2024": 8048,
         "2025": 7115,
-        "2026": 6208
+        "2026": 6414
       },
       "columns": [
         {
@@ -620,7 +620,7 @@
         "consip_consumi_convenzione__mart_spesa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-11-25T12:16:07.229270+00:00",
+        "at": "2026-12-02T00:56:52.084107+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -645,7 +645,7 @@
       "partitions": {
         "2024": 15930,
         "2025": 19590,
-        "2026": 21907
+        "2026": 22123
       },
       "columns": [
         {
@@ -780,7 +780,7 @@
         "consip_gare_asp__mart_esito_gare_provincia"
       ],
       "last_run": {
-        "at": "2026-11-25T12:18:23.935400+00:00",
+        "at": "2026-12-02T00:57:27.088116+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -803,7 +803,7 @@
       "partitions": {
         "2024": 243744,
         "2025": 294618,
-        "2026": 321290
+        "2026": 323319
       },
       "columns": [
         {
@@ -889,7 +889,7 @@
         "consip_operatori_economici__mart_concentrazione_imprese"
       ],
       "last_run": {
-        "at": "2026-11-25T12:24:43.621446+00:00",
+        "at": "2026-12-02T00:59:43.910507+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -913,7 +913,7 @@
       "partitions": {
         "2024": 20578,
         "2025": 17853,
-        "2026": 13181
+        "2026": 13688
       },
       "columns": [
         {
@@ -1004,7 +1004,7 @@
         "consip_ordini_convenzione__mart_spesa_per_convenzione"
       ],
       "last_run": {
-        "at": "2026-11-25T12:29:36.903374+00:00",
+        "at": "2026-12-02T01:01:02.616864+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1028,7 +1028,7 @@
       "partitions": {
         "2024": 124556,
         "2025": 119195,
-        "2026": 83908
+        "2026": 87410
       },
       "columns": [
         {
@@ -1120,7 +1120,7 @@
         "consip_ordini_mepa__mart_ordini_mepa_per_regione"
       ],
       "last_run": {
-        "at": "2026-11-25T12:33:30.897319+00:00",
+        "at": "2026-12-02T01:02:05.560164+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1144,7 +1144,7 @@
       "partitions": {
         "2024": 811313,
         "2025": 955039,
-        "2026": 1039750
+        "2026": 1046400
       },
       "columns": [
         {
@@ -1219,7 +1219,7 @@
         "consip_partecipazioni__mart_vincitori_per_strumento"
       ],
       "last_run": {
-        "at": "2026-11-25T13:02:47.913452+00:00",
+        "at": "2026-12-02T01:03:53.424641+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1244,7 +1244,7 @@
       "partitions": {
         "2024": 17956,
         "2025": 18364,
-        "2026": 14571
+        "2026": 14981
       },
       "columns": [
         {
@@ -1344,7 +1344,7 @@
         "consip_rdo_td_stipulate__mart_competizione_mepa"
       ],
       "last_run": {
-        "at": "2026-11-25T13:20:20.737702+00:00",
+        "at": "2026-12-02T01:04:51.312918+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
