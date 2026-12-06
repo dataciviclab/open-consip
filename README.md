@@ -59,10 +59,12 @@ su P.IVA/CF per identificare le imprese "dual-use" attive in entrambi i mercati.
 
 ### Key insight
 
-- **174K imprese dual-use** (24.5%) attive in entrambi i mercati
-- **139K solo CONSIP** (19.6%)
-- **397K solo ANAC** (55.8%)
-- Lombardia: 66.8% dual-use (la più integrata)
+Snapshot 2026 (765.752 imprese):
+
+- **187.402 imprese dual-use** (24,5%) attive in entrambi i mercati
+- **134.722 solo CONSIP** (17,6%)
+- **443.628 solo ANAC** (57,9%)
+- Trentino Alto Adige: 78,8% dual-use (la più integrata)
 
 ## Dashboard
 

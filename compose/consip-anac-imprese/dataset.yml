@@ -12,7 +12,9 @@ dataset:
     mode: snapshot
 
 # Compose: unisce CONSIP operatori-economici con ANAC mart_imprese su P.IVA/CF.
-# Eseguire prima: toolkit run per consip-operatori-economici e anac (mart_imprese).
+# Eseguire prima: toolkit run per consip-operatori-economici.
+# ANAC è un support external: il path lo risolve il registry del producer,
+# quindi non dipende dalla posizione locale del repo appalti-pubblici.
 
 raw:
   output_policy: overwrite
@@ -24,7 +26,14 @@ raw:
         filename: "operatori_consip.parquet"
       primary: true
 
-support: []
+support:
+  - name: anac_imprese
+    type: external
+    repo: appalti-pubblici
+    slug: anac_cross
+    layer: mart
+    table: mart_imprese
+    years: [2026]
 
 clean:
   sql: "sql/clean.sql"

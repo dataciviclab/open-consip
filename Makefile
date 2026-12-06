@@ -16,6 +16,7 @@ export TOOLKIT_ALLOW_SCRIPT_SOURCE := 1
 
 DATASETS := $(shell find datasets -name dataset.yml 2>/dev/null | sort)
 SUPPORT  := $(shell find support -name dataset.yml 2>/dev/null | sort)
+COMPOSES := $(shell find compose -name dataset.yml 2>/dev/null | sort)
 
 # --- Support seeds (eseguire prima dei dataset principali) ------------------
 
@@ -36,13 +37,22 @@ run:
 	done
 
 .PHONY: run-all
-run-all: seeds run
+run-all: seeds
+	@$(MAKE) --no-print-directory run
+	@$(MAKE) --no-print-directory run-compose
+
+.PHONY: run-compose
+run-compose:
+	@for f in $(COMPOSES); do \
+		echo "=== $$f ==="; \
+		$(TOOLKIT) run --config "$$f" || exit 1; \
+	done
 
 # --- Validazione config -------------------------------------------------------
 
 .PHONY: check
 check:
-	@for f in $(SUPPORT) $(DATASETS); do \
+	@for f in $(SUPPORT) $(DATASETS) $(COMPOSES); do \
 		echo "→ $$f"; \
 		$(TOOLKIT) run preflight --config "$$f" > /dev/null 2>&1 || exit 1; \
 	done

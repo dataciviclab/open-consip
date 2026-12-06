@@ -32,7 +32,7 @@ anac AS (
         SUM(n_subappalti) AS subappalti_anac,
         MAX(ruolo_prevalente) AS ruolo_prevalente,
         MAX(totale_attivita) AS totale_attivita_anac
-    FROM read_parquet('/home/gabry/dev/dataciviclab-workspace/appalti-pubblici/out/data/mart/anac_cross/*/mart_imprese.parquet')
+    FROM read_parquet('{support.anac_imprese.path}')
     WHERE cf IS NOT NULL AND TRIM(cf) != ''
     GROUP BY cf
 ),
