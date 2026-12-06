@@ -47,7 +47,7 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: latin-1
+    encoding: auto
     header: true
   required_columns:
   - identificativo_amministrazione

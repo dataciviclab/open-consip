@@ -48,7 +48,7 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: utf-8
+    encoding: auto
     header: true
   required_columns:
   - anno_riferimento

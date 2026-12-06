@@ -48,10 +48,8 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: latin-1
+    encoding: auto
     header: true
-    ignore_errors: true
-    null_padding: true
   required_columns:
   - anno_riferimento
   - denominazione_amministrazione
