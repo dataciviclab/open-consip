@@ -70,7 +70,7 @@ registry:
 	$(TOOLKIT) registry build
 
 registry-write:
-	$(TOOLKIT) registry build --prefix open_consip --write
+	$(TOOLKIT) registry build --prefix open-consip --write
 
 .PHONY: help
 help:

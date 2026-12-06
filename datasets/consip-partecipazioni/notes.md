@@ -8,7 +8,7 @@
 
 ### File CSV
 - 12 colonne, header con `#` nella prima colonna
-- Encoding: utf-8
+- Encoding: misto (latin-1 + UTF-8); `clean.read.encoding: auto` decodifica riga per riga
 - **678K righe nel 2026** — il più grande dei dataset CONSIP
 
 ### Anomalie note

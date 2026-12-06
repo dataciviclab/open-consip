@@ -10,8 +10,8 @@
 ### File CSV
 - 25 colonne, header con `#` nella prima colonna (`#Anno_Riferimento`)
 - Delimitatore: `,`
-- Encoding: latin-1 ( NON utf-8 )
-- Schema identico per tutti gli anni
+- Encoding: misto (latin-1 + UTF-8); `clean.read.encoding: auto` decodifica riga per riga
+- Schema identico per tutti gli anni (25 colonne)
 
 ### Anomalie note
 - La prima colonna inizia con `#`, va quotata in SQL come `"#Anno_Riferimento"`
@@ -19,6 +19,7 @@
 - Le date non sono ISO (formato italiano)
 - Le coordinate geografiche (`Latitudine_PA`, `Longitudine_PA`) sono la chiave unica del dataset
 - `Stato_gara` ha valori testuali non standardizzati
+- **Mojibake nella fonte**: 112 celle di `denominazione_gara` (2026) contengono `Ã`/`Â` da doppia codifica; alcuni byte sono già `?` e non sono recuperabili. Non è un problema del reader: il dataset va usato con questo caveat.
 
 ## Analitico
 
@@ -39,7 +40,7 @@ Distribuzione geografica delle gare ASP Consip.
 
 ## Cautele
 
-- La serie storica è omogenea? NO — 2024/2025 hanno 39 colonne nel raw, 2026 ne ha 25. Il clean.sql mappa solo le 25 colonne comuni, le extra vengono ignorate.
+- La serie storica è omogenea? Sì — 2024/2025/2026 hanno 25 colonne; il clean.sql mappa le stesse 25.
 - Ci sono discontinuità dichiarate? Non dichiarate
 - I valori nulli sono zero reale o dato mancante? `Denominazione_amministrazione` ha 1 null su ~6700 righe
 - **Deroga primary_key**: `identificativo_lotto` NON è unico (155 duplicati su 6700 righe). Lo stesso lotto compare in più gare/PA. Stessa logica di bandi-e-gare.

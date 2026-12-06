@@ -24,7 +24,7 @@
 
 ### Anomalie note
 - Il file `consumi-in-convenzione-2026.csv` era identico al 2025 fino a fine 2025 (dato non ancora aggiornato): è il motivo per cui il dataset era fermo a `2023-2025`. Verificato il 2026-10-28: il file è ora distinto (1,05 MB il 2025, 0,91 MB il 2026) e contiene `anno_riferimento = 2026`.
-- Il `2023` non è più pubblicato da Consip (finestra mobile di 3 anni): il file risponde 404. La serie 2023 resta solo nel nostro snapshot clean e **non è più riproducibile**.
+- Il `2023` non è più pubblicato da Consip (finestra mobile di 3 anni): il file risponde 404. La serie 2023 resta solo nel nostro snapshot clean e **non è più riproducibile**: è un archivio congelato, fuori dal period 2024–2026 del registry.
 - La colonna `#Anno_Riferimento` inizia con `#`, va quotata in SQL come `"#Anno_Riferimento"`.
 - I valori numerici con virgola decimale sono quotati nel CSV, quindi letti come VARCHAR. La clean.sql converte via `replace(..., ',', '.')`.
 
