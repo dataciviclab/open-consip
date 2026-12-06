@@ -100,7 +100,7 @@
         "consip_amministrazioni__mart_pa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-12-06T10:16:53.007175+00:00",
+        "at": "2026-12-06T11:13:28.766508+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -284,7 +284,7 @@
         "consip_bandi_e_gare__mart_competizione_strumento"
       ],
       "last_run": {
-        "at": "2026-12-06T10:17:06.333283+00:00",
+        "at": "2026-12-06T11:13:38.073116+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -388,7 +388,7 @@
         "consip_cataloghi__mart_cataloghi_per_categoria"
       ],
       "last_run": {
-        "at": "2026-12-06T10:29:02.406691+00:00",
+        "at": "2026-12-06T11:14:24.952608+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -481,7 +481,7 @@
         "consip_consumi_convenzione__mart_spesa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-12-06T10:17:19.576623+00:00",
+        "at": "2026-12-06T11:14:44.059262+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -641,7 +641,7 @@
         "consip_gare_asp__mart_esito_gare_provincia"
       ],
       "last_run": {
-        "at": "2026-12-06T10:17:39.532046+00:00",
+        "at": "2026-12-06T11:15:01.180435+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -750,7 +750,7 @@
         "consip_operatori_economici__mart_concentrazione_imprese"
       ],
       "last_run": {
-        "at": "2026-12-06T10:18:41.683042+00:00",
+        "at": "2026-12-06T11:16:17.499582+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -865,7 +865,7 @@
         "consip_ordini_convenzione__mart_spesa_per_convenzione"
       ],
       "last_run": {
-        "at": "2026-12-06T10:19:19.357140+00:00",
+        "at": "2026-12-06T11:17:01.106135+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -981,7 +981,7 @@
         "consip_ordini_mepa__mart_ordini_mepa_per_regione"
       ],
       "last_run": {
-        "at": "2026-12-06T10:19:50.760658+00:00",
+        "at": "2026-12-06T11:17:34.689647+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1080,7 +1080,7 @@
         "consip_partecipazioni__mart_vincitori_per_strumento"
       ],
       "last_run": {
-        "at": "2026-12-06T10:31:11.499439+00:00",
+        "at": "2026-12-06T11:19:16.246664+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1205,7 +1205,7 @@
         "consip_rdo_td_stipulate__mart_competizione_mepa"
       ],
       "last_run": {
-        "at": "2026-12-06T10:20:13.358345+00:00",
+        "at": "2026-12-06T11:20:18.571040+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
