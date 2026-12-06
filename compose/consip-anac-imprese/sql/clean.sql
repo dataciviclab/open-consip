@@ -17,7 +17,7 @@ consip AS (
         SUM(numero_abilitazioni) AS abilitazioni_consip,
         SUM(numero_transazioni) AS transazioni_consip,
         SUM(numero_contratti_attivi) AS contratti_attivi_consip
-    FROM raw_input
+    FROM read_parquet('{support.operatori_consip.clean}')
     WHERE partita_iva IS NOT NULL AND TRIM(partita_iva) != ''
     GROUP BY partita_iva
 ),
@@ -32,7 +32,7 @@ anac AS (
         SUM(n_subappalti) AS subappalti_anac,
         MAX(ruolo_prevalente) AS ruolo_prevalente,
         MAX(totale_attivita) AS totale_attivita_anac
-    FROM read_parquet('/home/gabry/dev/dataciviclab-workspace/appalti-pubblici/out/data/mart/anac_cross/*/mart_imprese.parquet')
+    FROM read_parquet('{support.anac_imprese.path}')
     WHERE cf IS NOT NULL AND TRIM(cf) != ''
     GROUP BY cf
 ),
