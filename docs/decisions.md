@@ -17,9 +17,9 @@ Le colonne `n_ordini` e `importo` nei dataset ordini non sono mai entrambe prese
 
 `identificativo_lotto` nei dati CONSIP è un hash alfanumerico (10 hex chars). Il CIG di ANAC ha lo stesso formato ma è assegnato da ANAC e non corrisponde ai lotti CONSIP. L'unico incrocio possibile tra CONSIP e ANAC è sulle imprese (P.IVA/CF).
 
-## Compose read_parquet
+## Compose rimossi
 
-Il compose `consip-composto` usa `read_parquet` con glob pattern (`/*_clean.parquet`) per aggregare più anni. Il toolkit non supporta nativamente questo pattern: il compose dipende dalla struttura dei path di output del toolkit.
+Il compose `consip-composto` è stato rimosso: non esisteva un `dataset.yml` né un artefatto pubblicato, solo un'entry legacy nel registry (rimossa). Il compose attivo è `consip-anac-imprese`, che unisce operatori economici CONSIP e aggiudicatari ANAC su P.IVA/CF.
 
 ## Dashboard senzaoutput committati
 
