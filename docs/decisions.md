@@ -19,9 +19,11 @@ Le colonne `n_ordini` e `importo` nei dataset ordini non sono mai entrambe prese
 
 ## Compose consip-anac-imprese
 
-Il compose unisce CONSIP `operatori-economici` con ANAC `anac_cross/mart_imprese` su P.IVA/CF. ANAC è dichiarato come `support: type: external` (`repo: appalti-pubblici`, `slug: anac_cross`, `layer: mart`, `table: mart_imprese`): il path lo risolve il registry del producer, non un path locale. È incluso in `make run-all`/`check` e nei path CI.
+Il compose non ha RAW (`raw.enabled: false`). Unisce due support:
+- `operatori_consip`: `type: dataset` verso `datasets/consip-operatori-economici/dataset.yml`, quindi usa il clean locale del repo;
+- `anac_imprese`: `type: external` (`repo: appalti-pubblici`, `slug: anac_cross`, `layer: mart`, `table: mart_imprese`), risolto dal registry del producer.
 
-Snapshot 2026: 765.752 imprese, di cui 187.402 dual-use (24,5%), 134.722 solo CONSIP, 443.628 solo ANAC.
+È incluso in `make run-all`/`check` e nei path CI. Snapshot 2026: 765.752 imprese, di cui 187.402 dual-use (24,5%), 134.722 solo CONSIP, 443.628 solo ANAC.
 
 ## Dashboard senzaoutput committati
 

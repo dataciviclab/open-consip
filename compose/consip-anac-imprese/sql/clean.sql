@@ -17,7 +17,7 @@ consip AS (
         SUM(numero_abilitazioni) AS abilitazioni_consip,
         SUM(numero_transazioni) AS transazioni_consip,
         SUM(numero_contratti_attivi) AS contratti_attivi_consip
-    FROM raw_input
+    FROM read_parquet('{support.operatori_consip.clean}')
     WHERE partita_iva IS NOT NULL AND TRIM(partita_iva) != ''
     GROUP BY partita_iva
 ),
