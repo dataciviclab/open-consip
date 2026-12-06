@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "open-consip",
   "source_repo": "dataciviclab/open-consip",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-06",
   "gcs": {
     "clean": "year",
     "prefix": "open-consip/"
@@ -100,7 +100,7 @@
         "consip_amministrazioni__mart_pa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:31.791010+00:00",
+        "at": "2026-12-06T10:16:53.007175+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -284,7 +284,7 @@
         "consip_bandi_e_gare__mart_competizione_strumento"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:47.563898+00:00",
+        "at": "2026-12-06T10:17:06.333283+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -306,11 +306,17 @@
         "end": 2026
       },
       "partitions": {
-        "2024": 711073,
-        "2025": 494745,
-        "2026": 296544
+        "2024": 790532,
+        "2025": 549989,
+        "2026": 329250
       },
       "columns": [
+        {
+          "name": "anno_riferimento",
+          "type": "INTEGER",
+          "role": "dimension",
+          "semantic_type": "year"
+        },
         {
           "name": "denominazione_iniziativa",
           "type": "VARCHAR",
@@ -382,155 +388,10 @@
         "consip_cataloghi__mart_cataloghi_per_categoria"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:33.212781+00:00",
+        "at": "2026-12-06T10:29:02.406691+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
-    },
-    {
-      "slug": "consip_composto",
-      "name": "Consip Composto",
-      "description": "Compose CONSIP: snapshot unificato anno × regione da tutti i dataset Consip.",
-      "source_id": "dataciviclab_composite",
-      "tags": [
-        "finanza-pubblica",
-        "consip",
-        "compose",
-        "cross"
-      ],
-      "category": "finanza-pubblica",
-      "period": {
-        "start": 2024,
-        "end": 2026
-      },
-      "columns": [
-        {
-          "name": "anno",
-          "type": "INTEGER",
-          "role": "dimension",
-          "semantic_type": "year"
-        },
-        {
-          "name": "regione",
-          "type": "VARCHAR",
-          "role": "dimension",
-          "semantic_type": "region_code"
-        },
-        {
-          "name": "n_gare",
-          "type": "BIGINT",
-          "role": "metric"
-        },
-        {
-          "name": "n_aggiudicate",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "tasso_aggiudicazione",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "base_asta_totale",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "valore_aggiudicato_totale",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "incidenza_prezzo",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "fornitori_medi_asp",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_contratti_mepa",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "valore_contratti_mepa",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "fornitori_medi_mepa",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "tempi_medi_stipula",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_imprese_totali",
-          "type": "BIGINT",
-          "role": "metric"
-        },
-        {
-          "name": "n_imprese_con_agg",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_imprese_con_contratti",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "tot_aggiudicazioni",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "spesa_utility",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "ordini_utility",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "spesa_ordini",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_ordini_totali",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_pa_con_ordini",
-          "type": "DOUBLE",
-          "role": "metric"
-        },
-        {
-          "name": "n_pa_totali",
-          "type": "BIGINT",
-          "role": "metric"
-        },
-        {
-          "name": "n_po_totali",
-          "type": "DOUBLE",
-          "role": "metric"
-        }
-      ],
-      "mart_refs": [
-        "consip_composto__mart_riepilogo"
-      ],
-      "location": "gs://dataciviclab-clean/open_consip/consip_composto/*/consip_composto_*_clean.parquet"
     },
     {
       "slug": "consip_consumi_convenzione",
@@ -620,7 +481,7 @@
         "consip_consumi_convenzione__mart_spesa_per_territorio"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:52.084107+00:00",
+        "at": "2026-12-06T10:17:19.576623+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -643,9 +504,9 @@
         "end": 2026
       },
       "partitions": {
-        "2024": 15930,
-        "2025": 19590,
-        "2026": 22123
+        "2024": 15931,
+        "2025": 19591,
+        "2026": 22143
       },
       "columns": [
         {
@@ -780,7 +641,7 @@
         "consip_gare_asp__mart_esito_gare_provincia"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:27.088116+00:00",
+        "at": "2026-12-06T10:17:39.532046+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -802,8 +663,8 @@
       },
       "partitions": {
         "2024": 243744,
-        "2025": 294618,
-        "2026": 323319
+        "2025": 294631,
+        "2026": 323335
       },
       "columns": [
         {
@@ -889,7 +750,7 @@
         "consip_operatori_economici__mart_concentrazione_imprese"
       ],
       "last_run": {
-        "at": "2026-12-02T00:59:43.910507+00:00",
+        "at": "2026-12-06T10:18:41.683042+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1004,7 +865,7 @@
         "consip_ordini_convenzione__mart_spesa_per_convenzione"
       ],
       "last_run": {
-        "at": "2026-12-02T01:01:02.616864+00:00",
+        "at": "2026-12-06T10:19:19.357140+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1120,7 +981,7 @@
         "consip_ordini_mepa__mart_ordini_mepa_per_regione"
       ],
       "last_run": {
-        "at": "2026-12-02T01:02:05.560164+00:00",
+        "at": "2026-12-06T10:19:50.760658+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1142,9 +1003,9 @@
         "end": 2026
       },
       "partitions": {
-        "2024": 811313,
-        "2025": 955039,
-        "2026": 1046400
+        "2024": 846633,
+        "2025": 1007414,
+        "2026": 1102996
       },
       "columns": [
         {
@@ -1219,7 +1080,7 @@
         "consip_partecipazioni__mart_vincitori_per_strumento"
       ],
       "last_run": {
-        "at": "2026-12-02T01:03:53.424641+00:00",
+        "at": "2026-12-06T10:31:11.499439+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1344,7 +1205,7 @@
         "consip_rdo_td_stipulate__mart_competizione_mepa"
       ],
       "last_run": {
-        "at": "2026-12-02T01:04:51.312918+00:00",
+        "at": "2026-12-06T10:20:13.358345+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1404,6 +1265,7 @@
       "table": "mart_cataloghi_per_categoria",
       "layout": "glob",
       "primary_key": [
+        "anno_riferimento",
         "tipo_strumento",
         "categoria_merceologica"
       ]

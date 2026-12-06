@@ -35,9 +35,8 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: utf-8
+    encoding: auto
     header: true
-    ignore_errors: true
     parallel: false
   required_columns:
   - denominazione_iniziativa

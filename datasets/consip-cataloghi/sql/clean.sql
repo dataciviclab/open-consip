@@ -1,4 +1,5 @@
 select
+  {year}::INTEGER as anno_riferimento,
   normalize_string("#Denominazione_Iniziativa") as denominazione_iniziativa,
   normalize_string("Denominazione_Lotto") as denominazione_lotto,
   normalize_string("Identificativo_Lotto") as identificativo_lotto,

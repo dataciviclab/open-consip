@@ -34,9 +34,8 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: latin-1
+    encoding: auto
     header: true
-    ignore_errors: true
   required_columns:
   - anno_riferimento
   - regione_pa

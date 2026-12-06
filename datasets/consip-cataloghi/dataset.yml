@@ -35,10 +35,10 @@ clean:
     source: auto
     mode: largest
     delim: ','
-    encoding: utf-8
+    encoding: auto
     header: true
-    ignore_errors: true
   required_columns:
+  - anno_riferimento
   - tipo_strumento
   - prodotto
   - codice_cpv
@@ -56,8 +56,8 @@ mart:
   validate:
     table_rules:
       mart_cataloghi_per_categoria:
-        required_columns: [tipo_strumento, categoria_merceologica, n_prodotti]
-        primary_key: [tipo_strumento, categoria_merceologica]
+        required_columns: [anno_riferimento, tipo_strumento, categoria_merceologica, n_prodotti]
+        primary_key: [anno_riferimento, tipo_strumento, categoria_merceologica]
         min_rows: 5
 validation:
   fail_on_error: true
