@@ -5,14 +5,13 @@ on:
     types: [closed]
     paths:
       - "datasets/**"
-      - "support/**"
       - "compose/**"
   schedule:
     - cron: "0 6 1 * *"
   workflow_dispatch:
     inputs:
-      years:
-        description: "Anni (es. 2025 o all)"
+      datasets:
+        description: "Uno o più slug separati da virgola (o path del dataset.yml). Vuoto = tutti. Vedi ADR-002."
         required: false
         default: ""
 
@@ -23,6 +22,9 @@ jobs:
     with:
       repo-slug: "open-consip"
       run-command: "make run-all"
+      detect-paths: "datasets compose"
+      run-batch-command: "toolkit run --batch batch.txt"
+      datasets: ${{ inputs.datasets }}
       # Il server CONSIP è intermittente per i runner GHA (connect timeout sui
       # download, non sui probe: il radar lo vede GREEN). `HttpClient` ritenta e
       # all'ultimo tentativo ripiega sul proxy se `BLOCKED_SOURCE_PROXY` è
