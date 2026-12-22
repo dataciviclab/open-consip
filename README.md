@@ -87,7 +87,11 @@ Dashboard Streamlit con 7 pagine:
 pip install -r requirements.txt
 
 # Validare config
-make check
+make check        # preflight aggregato
+make run-all      # seeds + batch dataset + compose
+make run-all YEARS=latest   # solo ultimo anno configurato
+make run-raw|run-clean|run-mart  # un layer sui dataset (input in locale)
+make run/<slug>   # un solo dataset (es. run/consip-gare-asp)
 
 # Eseguire support dataset
 make seeds
