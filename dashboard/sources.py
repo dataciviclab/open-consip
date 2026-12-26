@@ -5,12 +5,10 @@ Wrappa lab_connectors.duckdb.queries con @st.cache_data.
 
 from __future__ import annotations
 
-import streamlit as st
 import pandas as pd
-
+import streamlit as st
 from lab_connectors.duckdb.queries import (
     load_mart_table as _load_mart_table,
-    query_clean as _query_clean,
 )
 
 PREFIX = "open-consip/"
@@ -29,7 +27,3 @@ def load_mart(slug: str, table: str, year: int):
         return pd.DataFrame()
 
 
-@st.cache_data(ttl=3600, show_spinner=False)
-def query_clean(slug: str, sql: str, years: tuple[int, ...]):
-    """Esegue SQL sul clean layer (cached 1h)."""
-    return _query_clean(slug, sql, list(years), prefix=PREFIX)
