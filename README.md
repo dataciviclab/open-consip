@@ -84,7 +84,7 @@ Dashboard Streamlit con 7 pagine:
 
 ```bash
 # Setup
-pip install -r requirements.txt
+pip install -e ".[dev,pipeline]"
 
 # Validare config
 make check        # preflight aggregato
@@ -129,7 +129,7 @@ open-consip/
 ├── tests/                      # contract test
 ├── .github/workflows/          # check.yml, pipeline.yml
 ├── Makefile
-└── requirements.txt
+└── pyproject.toml
 ```
 
 ## CI/CD
