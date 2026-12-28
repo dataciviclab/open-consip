@@ -1,6 +1,6 @@
 {
   "source_id": "consip_open_data",
-  "generated_at": "2026-12-21T11:57:54+00:00",
+  "generated_at": "2026-12-28T13:19:59+00:00",
   "report_version": 1,
   "timing": {},
   "identity": {
@@ -11,22 +11,22 @@
     "observation_mode": "catalog-watch",
     "verdict": "go",
     "note": "CKAN proprio di Consip (dati.consip.it, 16 package al 2026-10-28). I dataset del repo consumano /download/dataset/ sullo stesso portale. Baseline centrale 17 package (2026-04-10, reliability medium): il catalog-watch per-repo rende visibile quel delta.",
-    "last_probed": "2026-12-21"
+    "last_probed": "2026-12-28"
   },
   "health": {
     "radar_status": "GREEN",
     "http_code": "200",
     "note": null,
     "ssl_fallback": false,
-    "streak": 9
+    "streak": 10
   },
   "inventory": {
-    "total_items": 16,
-    "active_items": 16,
+    "total_items": 17,
+    "active_items": 17,
     "stale_items": 0,
     "method": "package_search",
-    "captured_at": "2026-12-21T11:57:38+00:00",
-    "checked_at": "2026-12-21T11:57:38+00:00",
+    "captured_at": "2026-12-28T13:19:40+00:00",
+    "checked_at": "2026-12-28T13:19:40+00:00",
     "freshness_basis": "run_time",
     "baseline_value": null,
     "baseline_date": null,
@@ -35,33 +35,44 @@
     "delta_pct": null,
     "formats": {
       "XLSX,JSON,CSV": 14,
-      "XLSX,TTL,JSON,CSV": 2
+      "XLSX,TTL,JSON,CSV": 2,
+      "CSV,XLSX,JSON": 1
     }
   },
   "source_check": {
-    "last_run": "2026-12-21T11:57:54Z",
-    "groups_total": 16,
-    "groups_checked": 16,
-    "groups_probed": 16,
-    "groups_reachable": 16,
+    "last_run": "2026-12-28T13:19:59Z",
+    "groups_total": 17,
+    "groups_checked": 17,
+    "groups_probed": 17,
+    "groups_reachable": 17,
     "groups_unreachable": 0,
     "groups_not_checked": 0,
     "groups_blocked": 0,
     "groups_skipped": 0,
-    "groups_validatable": 16,
+    "groups_validatable": 17,
     "coverage_probed_pct": 100.0,
     "coverage_validatable_pct": 100.0,
     "coverage_status": "full",
     "coverage_anomaly": null,
     "coverage_pct": 100.0,
-    "total_scored": 16,
-    "reachable": 16,
-    "csv_count": 16,
-    "with_csv_schema": 16,
-    "avg_readiness": 10.0,
+    "total_scored": 17,
+    "reachable": 17,
+    "csv_count": 17,
+    "with_csv_schema": 17,
+    "avg_readiness": 9.9,
     "readiness_applicable": true,
     "readiness_basis": "csv_schema",
     "top_items": [
+      {
+        "name": "consip_open_data/adesioni",
+        "score": 10,
+        "year_range": [
+          2026,
+          2026
+        ],
+        "format": "xlsx,json,csv",
+        "reachable": true
+      },
       {
         "name": "consip_open_data/amministrazioni-del-programma",
         "score": 10,
@@ -101,29 +112,19 @@
         ],
         "format": "xlsx,ttl,json,csv",
         "reachable": true
-      },
-      {
-        "name": "consip_open_data/beni-e-servizi-acquistati-tramite-rdotd-sul-mepa",
-        "score": 10,
-        "year_range": [
-          2026,
-          2026
-        ],
-        "format": "xlsx,json,csv",
-        "reachable": true
       }
     ],
     "not_checked_non_csv": 0,
     "blocked_items": 0,
     "validation_skipped": 0,
     "catalog_only": false,
-    "probeable_items": 16,
+    "probeable_items": 17,
     "reachability_pct": 100.0,
     "formato_aperto": {
       "score": 90.0,
       "perc_aperto": 100.0,
       "perc_reachable": 100.0,
-      "total": 16,
+      "total": 17,
       "fonte": "source_check"
     }
   },
